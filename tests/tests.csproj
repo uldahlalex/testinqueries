@@ -28,6 +28,8 @@
         <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.13.0" />
         <PackageReference Include="xunit.v3" Version="3.0.1" />
         <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+        <PackageReference Include="Sieve.Query.Builder" Version="1.1.2" />
+        <PackageReference Include="Bogus" Version="35.6.5" />
     </ItemGroup>
 
 </Project>

@@ -9,5 +9,6 @@ public class Startup
     public void ConfigureServices(IServiceCollection services)
     {
         Program.ConfigureServices(services);
+        services.AddScoped<DataSeeder>();
     }
 }
