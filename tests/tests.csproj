@@ -22,8 +22,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Bogus" Version="35.6.5" />
-        <PackageReference Include="Sieve.Query.Builder" Version="1.1.2" /> 
+
         <PackageReference Include="Xunit.DependencyInjection" Version="10.6.0" />
         <ProjectReference Include="../sieveclientdemo/sievefilteringinternational.csproj" />
         <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.13.0" />
